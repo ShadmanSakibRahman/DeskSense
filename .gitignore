@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+!yolov8n.pt
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+runs/
+*.mp4
+*.avi
+*.mov
